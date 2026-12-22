@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CatPilot AI</string>
+    <string name="service_description">Reads visible game UI while enabled to support CatPilot. Only acts while Merge Cats is foregrounded.</string>
+</resources>
